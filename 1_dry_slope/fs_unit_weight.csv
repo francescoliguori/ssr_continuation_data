@@ -1,0 +1,4 @@
+unit_weight_kN_m3,FS_predicted,FS_continuation,iterations_continuation,time_continuation_s,FS_restart,iterations_restart,time_restart_s
+20.0,1.3640,1.3640,1,0.00,1.3640,124,0.14
+20.4,1.3521,1.3545,9,0.01,1.3545,118,0.14
+21.0,1.3371,1.3407,12,0.02,1.3406,122,0.13
